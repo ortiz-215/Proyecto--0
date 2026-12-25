@@ -1,4 +1,4 @@
-FROM scratch
+FROM alpine:latest
 COPY bin/zaka-rust-web /app
 COPY src/panel.html /app-panel.html
 COPY data /data
